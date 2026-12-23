@@ -1,0 +1,24 @@
+# Secrets et configuration locale
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Données locales, caches IA et volumes
+data/raw/
+data/uploads/
+hf_cache/
+mlruns/
+*.sqlite
+
+# macOS / éditeurs
+.DS_Store
+.vscode/
+.idea/
